@@ -12,7 +12,7 @@
 | :--- | :--- |
 | **[Terminal Profile](https://github.com/gustavomaiacastelobranco/gustavomaiacastelobranco)** · `Published`<br>Visual identity, information hierarchy and accessible labels for a GitHub README. | **Local AI Job Queue** · `Architecture draft`<br>A home PC handles inference; a cloud queue holds jobs when the machine is offline. |
 | **03 · Open Source** | **04 · Creative Coding** |
-| **Render Manifest Checker** · `Private MVP`<br>A dependency-free CLI that flags missing assets and timeline errors before rendering. | **ATLAS 3D** · `Prototype`<br>A Three.js workspace for visualizing multi-agent workflows. Not a live orchestration service. |
+| **[Render Manifest Checker](https://github.com/gustavomaiacastelobranco/render-manifest-checker-cli)** · [v0.1.0](https://github.com/gustavomaiacastelobranco/render-manifest-checker-cli/releases/tag/v0.1.0)<br>A dependency-free CLI that flags missing assets and timeline errors before rendering. | **ATLAS 3D** · `Prototype`<br>A Three.js workspace for visualizing multi-agent workflows. Not a live orchestration service. |
 
 <details>
 <summary><strong>⌘ Workbench &amp; build notes</strong></summary>
