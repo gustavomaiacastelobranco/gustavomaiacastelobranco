@@ -12,7 +12,7 @@
 | :--- | :--- |
 | **[Terminal Profile](https://github.com/gustavomaiacastelobranco/gustavomaiacastelobranco)** · `Published`<br>Visual identity, information hierarchy and accessible labels for a GitHub README. | **Local AI Job Queue** · `Architecture draft`<br>A home PC handles inference; a cloud queue holds jobs when the machine is offline. |
 | **03 · Open Source** | **04 · Creative Coding** |
-| **[Render Manifest Checker](https://github.com/gustavomaiacastelobranco/render-manifest-checker-cli)** · [v0.2.0](https://github.com/gustavomaiacastelobranco/render-manifest-checker-cli/releases/tag/v0.2.0)<br>A dependency-free preflight CLI and Render Doctor skill for diagnosing missing assets and timeline errors. | **ATLAS 3D** · `Prototype`<br>A Three.js workspace for visualizing multi-agent workflows. Not a live orchestration service. |
+| **[Render Manifest Checker](https://github.com/gustavomaiacastelobranco/render-manifest-checker-cli)** · [v0.2.0](https://github.com/gustavomaiacastelobranco/render-manifest-checker-cli/releases/tag/v0.2.0)<br>A dependency-free preflight CLI and Render Doctor skill for diagnosing missing assets and timeline errors. | **[ATLAS 3D](https://github.com/gustavomaiacastelobranco/atlas-3d-aurora)** · [v0.1.0](https://github.com/gustavomaiacastelobranco/atlas-3d-aurora/releases/tag/v0.1.0)<br>An offline, interactive 3D studio for exploring a fictional multi-agent workflow. Built with Canvas perspective projection. |
 
 <details>
 <summary><strong>⌘ Workbench &amp; build notes</strong></summary>
